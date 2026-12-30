@@ -147,6 +147,7 @@ O **Awesome Dev Vault** é um repositório centralizado, curado a dedo e mantido
 - [Lazygit](https://github.com/jesseduffield/lazygit) - Interface de terminal simples e veloz para comandos Git que transforma o seu fluxo de trabalho.
 - [Act](https://github.com/nektos/act) - Execute e teste suas GitHub Actions localmente em containers Docker antes de subir o commit.
 - [Conventional Commits](https://www.conventionalcommits.org/) - Especificação formal e padronizada para mensagens de commit legíveis por humanos e máquinas.
+- [Zipline](https://zipline.fast) - Executa jobs do GitHub Actions em máquinas Linux de 2 a 64 vCPUs.
 
 ---
 
